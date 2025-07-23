@@ -1,0 +1,258 @@
+*{
+     font-family: "Playfair Display", serif;
+     margin: 0%;
+     padding: 0%;
+}
+.container{
+    width: 100%;
+    position: relative;
+}
+#home{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 100px;
+}
+#logo{
+    width: 130px;
+}
+.links{
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+.link{
+margin-left: 80px;
+text-decoration: none;
+font-size: 20px;
+font-weight: 800;
+color: rgb(0, 0, 0);
+}
+.link:hover{
+    color: orange;
+}
+.hero{
+    margin-top: 5%;
+    margin-left: 10%;
+}
+.hero h1{
+    font-size: 80px;
+}
+#steel{
+    color: orange;
+}
+.hero p{
+    font-size: 20px;
+    margin: 20px 0px 40px 0px;
+}
+.hero a{
+    background-color: black;
+    color: orange;
+    padding: 20px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+}
+.hero-image{
+    height: 30%;
+    width: 40%;
+    position: absolute;
+    right: 40px;
+    bottom: 1200px;
+}
+.imgGroup{
+    position: absolute;
+    height: 100%;
+    transition: bottom 1s, left 2s;
+    transform:translateX(-50%);
+    left: 50%;
+    bottom: 0px;
+}
+.hero-image:hover #imgShape{
+    bottom: 70px;
+}
+.hero-image:hover #imgGirl{
+    left: 40%;
+}
+/* .about{
+    margin-top: 30%;
+    margin-left: 49%;
+}
+.about, h4{
+    font-size: 30px;
+}
+#Introduction{
+    color: orange;
+}
+.about p{
+     font-size:20px ;
+      margin: 50px 0px 0px 100px;
+}
+.aboutimg{ 
+    position: absolute;
+    height: 50%;
+    right: 55%;
+    top: 145%;
+    padding-bottom: 60px;
+
+}
+
+
+.icontext1{
+        position: absolute;
+         padding-left: 60%;
+         bottom: -62%;
+    
+}
+.icontext2{
+      position: absolute;
+         padding-left: 60%;
+         bottom: -71.5%;
+}
+.icontext3{
+      position: absolute;
+         padding-left: 60%;
+         bottom: -80.9%;
+}
+.icontext4{
+       position: absolute;
+         padding-left: 60%;
+         bottom: -90.5%;
+} */
+ #about{
+    margin: 20% 0 8% 8%;
+ }
+ .heading{
+    text-align: center;
+ }
+  .heading h1{
+    font-size: 30px;
+ }
+ .heading span{
+    font-size: 30px;
+    color: orange;
+ }
+ .about-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+ }
+ .about-image img{
+    width: 80%;
+ }
+ .about-details{
+    margin-top: 30px;
+
+ }
+ .about-details p{
+    font-size: 20px;
+    font-weight: 600;
+ }
+ .information{
+    margin: 30px 10px;
+ }
+ .info-box{
+    margin-bottom: 20px;
+ }
+ .info-box span{
+    margin-left: 20px;
+    font-weight: 600;
+ }
+ #skills{
+    margin: 3% 8% 0 8%;
+ }
+ .skill-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap:20px ;
+ }
+ .skills-image img{
+    width: 80%;
+ }
+ .progress-bar{
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 20px;
+ }
+ .bar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+ }
+ .htmlbar{
+    background-color: orange;
+    width: 85%;
+
+ }
+.cssbar{
+    background-color: orange;
+    width: 95%;
+}
+ 
+.jsbar{
+    background-color: orange;
+}
+.reactbar{
+    background-color: orange;
+    width: 65%;
+}
+ #contact{
+    margin: 3% 8% 0 8%;
+    padding-bottom: 20px;
+ }
+ .icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+ }
+ .icon,.upicon {
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+ }
+ .icon i{
+   color: black;
+ }
+ .icon:hover{
+   background-image: linear-gradient(to top right, yellow , red);
+   animation: shake 2s;
+ }
+ 
+ @keyframes shake{
+   10%{
+      transform: rotate(15deg);
+   }
+    20%{
+      transform: rotate(-15deg);
+   }
+    30%{
+      transform: rotate(15deg);
+   }
+    40%{
+      transform: rotate(-15deg);
+   }
+ }
+ .copyright{
+   text-align: center;
+   font-size: 8px;
+   padding-top: 40px;
+   padding-bottom: 50px;
+ }
+
+.upicon{
+  
+  background-image: linear-gradient(yellow , red ) ;
+  float: right;
+ 
+}
